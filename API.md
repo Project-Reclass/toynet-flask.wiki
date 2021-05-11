@@ -1,6 +1,6 @@
 API resources are:
 
-/api/toynet/session: send POST to create new session (containing toynet_user_id and toynet_session_id), get toynet_session_id in response.
+/api/toynet/session: send POST to create new session (containing toynet_user_id and toynet_topo_id in JSON format), get toynet_session_id in response.
 
 /api/toynet/session/<session_id>: send GET to get the details of that session (the original topo_id, the topology XML itself, the user_id, the create_time and update_time). Send a PUT request to update the topology XML
 
