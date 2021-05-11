@@ -7,16 +7,14 @@ API resources are:
     "toynet_topo_id": <topo_id>
 }`
 
-returns:
-
-on success:
+returns on success:
 
 `{
     "status": true,
     "toynet_session_id: <session_id>
 }`
 
-on failure:
+returns on failure:
 
 `{
     "message": 500, 400
